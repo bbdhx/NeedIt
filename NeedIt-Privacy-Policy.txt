@@ -1,0 +1,57 @@
+NeedIt Privacy Policy
+
+Last updated December 23, 2026
+Applies to NeedIt 1.0.0 for macOS
+
+NeedIt lets you save and reuse clipboard history on your Mac. This policy explains how the developer of NeedIt (“we”) handles information. For privacy questions, contact imporvbnhiem@icloud.com.
+
+1. When NeedIt reads the clipboard
+
+On first use, NeedIt waits for you to turn on recording. While running with recording enabled, it checks for changes to the system clipboard and reads newly copied, supported content so you can search, preview, copy or drag it later. Closing the main window can leave NeedIt running in the menu bar. You can pause recording, skip the next copy, enter presentation mode or quit. Locking history pauses recording. Stopping recording does not erase saved items.
+
+The clipboard may contain passwords, verification codes, private conversations and other people’s information. NeedIt filters some items using source applications and sensitive-content markers. These safeguards can miss sensitive items. Pause recording before copying confidential material. You can skip items with an unknown source in Privacy settings. Some plans also allow custom app exclusions.
+
+2. Information stored on your Mac
+
+History may include text and formatting, links, color values, images, file references, copy times, and source app names and identifiers. To distinguish sources such as Spotlight, NeedIt may consult clipboard markers, the foreground app, and window positions and sizes. It does not read window pixels for this purpose. Source attribution can be inaccurate. A screenshot saved only to disk does not automatically enter clipboard history.
+
+NeedIt stores favorites, names, folders, search rules you save and app preferences locally. Search, image text recognition and link cleanup run on your Mac. The recognized-text index for image search stays in memory. Text you choose to copy or save from recognition is handled like other content.
+
+3. Files, exports and sharing
+
+By default, files copied in Finder are stored as references. These can include names, paths and macOS bookmarks for authorized access. A reference may stop working if the original moves, is deleted or becomes inaccessible. Automatic file copies are off by default. You can save a separate image copy or enable local copies for supported files. Removing saved copies leaves the history references and original files in place. Previewing, dragging or copying saved files may create temporary files.
+
+You can export supported favorite text, images, names and folder information in a password-encrypted backup. The backup excludes file references, source apps and the full history database. Protect the backup and its password. Cloud folders, Universal Clipboard, system backups and other apps you copy or drag content to handle data according to their own settings and policies.
+
+4. Retention and deletion
+
+New installations keep ordinary history for three days by default. The free plan allows up to 30 items and up to three days of ordinary history. Annual and lifetime plans allow up to 1,000 items and offer longer retention or no time limit. Each plan allows up to 500 MB of content and 20 MB per item. Favorites count toward these limits and do not expire with ordinary history. After a plan change, earlier entries may retain their previous retention settings.
+
+Items you delete manually usually go to Recently Deleted. They can be recovered for up to seven days, subject to limits of 100 items and 100 MB. Older items may be removed sooner. You can delete items permanently there. Ordinary history removed automatically because of expiry, shorter retention, capacity or item limits bypasses Recently Deleted.
+
+In Settings → Storage, you can clear ordinary history and the corresponding items in Recently Deleted. You can choose to include favorites. Saved filters, folders and preferences are managed separately. Clearing history does not erase the system clipboard, original Finder files, exported backups or copies already given to other apps.
+
+5. Local security
+
+History resides in the app’s local sandbox. The history database has no separate encryption. History Lock limits access through the NeedIt interface. If you choose a separate password, NeedIt stores verification data locally and does not save the password in plain text. macOS handles system authentication. NeedIt does not receive your fingerprints or Mac login password. We recommend a Mac login password, automatic screen locking and disk encryption.
+
+6. Purchases, external services and transfers
+
+Local history requires no NeedIt account. NeedIt does not upload clipboard history to developer servers, use advertising or third-party behavioral tracking SDKs, or sell clipboard contents. We cannot remotely view, recover or delete your local history.
+
+If you purchase, subscribe or restore purchases through the App Store, Apple handles payments and account management. NeedIt uses StoreKit to verify products, transactions and subscription status to provide access. It does not receive your full payment card details. If you open external websites such as Apple or GitHub, they may receive your network address and browser information under their own policies. You can also contact us directly by email.
+
+7. Support and feedback
+
+Opening the feedback window sends nothing. A new feedback email contains only a preset recipient and subject. You can choose to copy your app version, macOS version and interface language. These diagnostics contain no clipboard history. Only if you send a message do we receive your email address, message and any information you attach. Remove passwords, clipboard contents and personal information you lack permission to share. Keep private information out of public GitHub discussions.
+
+We use feedback to reply, troubleshoot and improve the app. We keep correspondence only as long as needed to handle your request and meet applicable legal obligations. Email providers process message delivery. We do not share feedback for advertising. Disclosure is limited to what is needed to provide support or required by law.
+
+8. Your choices and changes to this policy
+
+You can pause recording, change settings and delete local data at any time. To request access to, correction of or deletion of information you sent us, to object to processing, or to withdraw consent where it applies, email imporvbnhiem@icloud.com. We handle requests in accordance with applicable law. You may also contact your local data protection authority to make a complaint.
+
+We will update this policy and the date above as our features or information practices change. We will give appropriate notice of material changes and seek consent where required by law.
+
+Product support
+https://github.com/bbdhx/NeedIt
