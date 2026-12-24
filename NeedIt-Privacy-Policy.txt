@@ -1,6 +1,6 @@
 NeedIt Privacy Policy
 
-Last updated December 23, 2026
+Last updated December 24, 2026
 Applies to NeedIt 1.0.0 for macOS
 
 NeedIt lets you save and reuse clipboard history on your Mac. This policy explains how the developer of NeedIt (“we”) handles information. For privacy questions, contact imporvbnhiem@icloud.com.
@@ -25,7 +25,7 @@ You can export supported favorite text, images, names and folder information in 
 
 4. Retention and deletion
 
-New installations keep ordinary history for three days by default. The free plan allows up to 30 items and up to three days of ordinary history. Annual and lifetime plans allow up to 1,000 items and offer longer retention or no time limit. Each plan allows up to 500 MB of content and 20 MB per item. Favorites count toward these limits and do not expire with ordinary history. After a plan change, earlier entries may retain their previous retention settings.
+New installations keep ordinary history for three days by default. The free plan keeps up to 30 clips for up to three days, with a maximum of 20 MB per clip. Annual and lifetime plans default to 1,000 clips and 20 MB per clip. You can choose from 100 to 5,000 clips, raise the per-clip limit to 30 MB or 50 MB, and extend or remove the time limit. Local history storage defaults to 500 MB on all plans and can be set from 250 MB to 2 GB. Favorites count toward these limits and do not expire with ordinary history. Lowering the per-clip limit does not affect existing clips. If reducing the count or storage limit would remove ordinary clips, NeedIt asks for confirmation first. After a plan change, earlier entries may retain their previous retention settings.
 
 Items you delete manually usually go to Recently Deleted. They can be recovered for up to seven days, subject to limits of 100 items and 100 MB. Older items may be removed sooner. You can delete items permanently there. Ordinary history removed automatically because of expiry, shorter retention, capacity or item limits bypasses Recently Deleted.
 
